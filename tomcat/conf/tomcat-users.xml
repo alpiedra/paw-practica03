@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tomcat-users xmlns="http://tomcat.apache.org/xml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd">
+
+<!-- PAW
+  Usuarios de administración de Tomcat
+  Copia estos dos elementos dentro del elemento tomcat-users el fichero %TOMCAT_HOME%\conf\tomcat-users.xml
+-->
+    <user username="admin" password="adminadmin" roles="manager-script, admin" />
+    <user username="manager" password="managermanager" roles="admin-gui, manager-gui, admin" />
+
+</tomcat-users>
